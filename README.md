@@ -1,82 +1,22 @@
-<!--
-  ==========  BEFORE YOU PUBLISH, REPLACE  ==========
-  1. YOUR_USERNAME          -> your GitHub username
-  2. YOUR-LINKEDIN-URL      -> your LinkedIn profile link
-  3. YOUR-EMAIL@gmail.com   -> your real email
-  4. Project links below    -> your live demos and repos
-  5. Name / project text    -> these live inside the files in /assets (send them to me and I'll regenerate)
--->
+<p align="center">
+  <img src="./assets/header.svg" alt="Omnia Yasin — Front-End Developer" width="100%"/>
+</p>
 
-<div align="center">
-  <img src="assets/hero.svg" alt="Front-End Developer - Physics and CS Graduate" width="100%"/>
-</div>
+<p align="center">
+  <img src="./assets/about.svg" alt="About me — Omnia Yasin" width="100%"/>
+</p>
 
-<div align="center">
-  <img src="assets/heading-about.svg" alt="About Me" width="100%"/>
-</div>
+<p align="center">
+  <img src="./assets/skills.svg" alt="Skills — Omnia Yasin" width="100%"/>
+</p>
 
-<div align="center">
-  <img src="assets/about.svg" alt="Physics and CS graduate 2025, responsive projects, Git, currently learning Angular" width="100%"/>
-</div>
+<h3 align="center">GitHub Stats</h3>
 
-<br/>
+<p align="center">
+  <img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=eng-omnia-yassen&show_icons=true&border_radius=18&bg_color=1D1422&border_color=75415F&title_color=D69AB9&text_color=D8C5D2&icon_color=E8C8DA&ring_color=D69AB9&include_all_commits=true&count_private=true"/>
+  <img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng-omnia-yassen&layout=compact&langs_count=8&border_radius=18&bg_color=1D1422&border_color=75415F&title_color=D69AB9&text_color=D8C5D2"/>
+</p>
 
-I'm a **Physics & Computer Science graduate (2025)** focused on front-end development. I build responsive interfaces with HTML, CSS/SCSS, JavaScript and TypeScript, speed up my workflow with Gulp and Git, and I'm currently learning **Angular**.
-
-My science background taught me to break big problems into small steps, and I use the same approach on every project.
-
-- 📍 Cairo, Egypt
-- 🔭 Currently learning Angular
-- 📫 Open to junior Front-End opportunities <!-- delete this line if you're not looking for work -->
-
-<div align="center">
-  <img src="assets/heading-skills.svg" alt="Skills" width="100%"/>
-</div>
-
-<div align="center">
-  <img src="assets/skills.svg" alt="HTML5, CSS3, Sass/SCSS, JavaScript, TypeScript, Bootstrap, jQuery, Plugins, Git, GitHub, Gulp, Responsive Design. Currently learning Angular." width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/heading-projects.svg" alt="Projects" width="100%"/>
-</div>
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME/project-one"><img src="assets/project-1.svg" alt="Project One - HTML, SCSS, JavaScript - Responsive" width="100%"/></a>
-
-<a href="https://YOUR_USERNAME.github.io/project-one">Live Demo</a> &nbsp;•&nbsp; <a href="https://github.com/YOUR_USERNAME/project-one">Source Code</a>
-
-<br/>
-
-<a href="https://github.com/YOUR_USERNAME/project-two"><img src="assets/project-2.svg" alt="Project Two - HTML, CSS, Bootstrap - Responsive" width="100%"/></a>
-
-<a href="https://YOUR_USERNAME.github.io/project-two">Live Demo</a> &nbsp;•&nbsp; <a href="https://github.com/YOUR_USERNAME/project-two">Source Code</a>
-
-<br/>
-
-<a href="https://github.com/YOUR_USERNAME/project-three"><img src="assets/project-3.svg" alt="Project Three - HTML, SCSS, TypeScript - Responsive" width="100%"/></a>
-
-<a href="https://YOUR_USERNAME.github.io/project-three">Live Demo</a> &nbsp;•&nbsp; <a href="https://github.com/YOUR_USERNAME/project-three">Source Code</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/heading-contact.svg" alt="Let's Connect" width="100%"/>
-</div>
-
-<div align="center">
-
-Open to questions, collaboration and new opportunities.
-
-<a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-FF4D8D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-FF9F43?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://YOUR_USERNAME.github.io"><img src="https://img.shields.io/badge/Portfolio-2DE2E6?style=for-the-badge&logo=githubpages&logoColor=0B1026" alt="Portfolio"/></a>
-
-</div>
-
-<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
+<p align="center">
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=eng-omnia-yassen&background=1D1422&border=75415F&stroke=75415F&ring=D69AB9&fire=E8C8DA&currStreakNum=F3E7EF&sideNums=F3E7EF&currStreakLabel=D69AB9&sideLabels=D8C5D2&dates=B99CAD&border_radius=18"/>
+</p>

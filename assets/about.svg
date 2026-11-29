@@ -1,64 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="About: Physics and CS graduate 2025, responsive projects, Git, learning Angular">
-<defs>
-<linearGradient id="gMain" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF4D8D"/><stop offset=".55" stop-color="#FF9F43"/><stop offset="1" stop-color="#FFD93D"/></linearGradient>
-<linearGradient id="gCool" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DE2E6"/><stop offset="1" stop-color="#FF4D8D"/></linearGradient>
-<linearGradient id="gSun" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD93D"/><stop offset="1" stop-color="#2DE2E6"/></linearGradient>
-<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1026"/><stop offset="1" stop-color="#1B1445"/></linearGradient>
-<linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<radialGradient id="bPink"><stop offset="0" stop-color="#FF4D8D" stop-opacity=".5"/><stop offset="1" stop-color="#FF4D8D" stop-opacity="0"/></radialGradient>
-<radialGradient id="bCyan"><stop offset="0" stop-color="#2DE2E6" stop-opacity=".4"/><stop offset="1" stop-color="#2DE2E6" stop-opacity="0"/></radialGradient>
-<radialGradient id="bOrange"><stop offset="0" stop-color="#FF9F43" stop-opacity=".45"/><stop offset="1" stop-color="#FF9F43" stop-opacity="0"/></radialGradient>
-<style>
-text{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-.mono{font-family:'Fira Code',Consolas,'Courier New',monospace}
-@keyframes sweep{0%{transform:translateX(-300px) skewX(-20deg)}55%,100%{transform:translateX(1250px) skewX(-20deg)}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-@keyframes floatS{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@keyframes twinkle{0%,100%{opacity:.12}50%{opacity:.95}}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-14px)}}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-900px)}}
-.shine{animation:sweep 6s ease-in-out infinite}
-.float{animation:float 5s ease-in-out infinite}
-.floatS{animation:floatS 3.6s ease-in-out infinite}
-.drift{animation:drift 9s ease-in-out infinite}
-.tw{animation:twinkle 3s ease-in-out infinite}
-.rise{animation:rise .9s ease-out both}
-.grow{transform-box:fill-box;transform-origin:center;animation:grow 1.2s ease-out both}
-.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite}
-.wave{animation:wave 14s linear infinite}
-</style>
-
-</defs>
-<clipPath id="c"><rect x="0" y="10" width="200" height="140" rx="20"/><rect x="233" y="10" width="200" height="140" rx="20"/><rect x="466" y="10" width="200" height="140" rx="20"/><rect x="699" y="10" width="200" height="140" rx="20"/></clipPath>
-<g class="floatS" style="animation-delay:0.0s">
-<rect x="1" y="11" width="198" height="138" rx="20" fill="#131A3A" stroke="#FF4D8D" stroke-width="2"/>
-<circle clip-path="url(#c)" cx="170" cy="40" r="46" fill="#FF4D8D" opacity=".10"/>
-<text x="24" y="73" font-size="36" font-weight="800" fill="#FF4D8D">2025</text>
-<text x="24" y="104" font-size="15" fill="#fff">Physics &amp; CS</text>
-<text x="24" y="124" font-size="15" fill="#AEB8E6">Graduate</text>
-</g>
-<g class="floatS" style="animation-delay:0.5s">
-<rect x="234" y="11" width="198" height="138" rx="20" fill="#131A3A" stroke="#FF9F43" stroke-width="2"/>
-<circle clip-path="url(#c)" cx="403" cy="40" r="46" fill="#FF9F43" opacity=".10"/>
-<text x="257" y="73" font-size="36" font-weight="800" fill="#FF9F43">100%</text>
-<text x="257" y="104" font-size="15" fill="#fff">Responsive</text>
-<text x="257" y="124" font-size="15" fill="#AEB8E6">Projects</text>
-</g>
-<g class="floatS" style="animation-delay:1.0s">
-<rect x="467" y="11" width="198" height="138" rx="20" fill="#131A3A" stroke="#FFD93D" stroke-width="2"/>
-<circle clip-path="url(#c)" cx="636" cy="40" r="46" fill="#FFD93D" opacity=".10"/>
-<text x="490" y="73" font-size="36" font-weight="800" fill="#FFD93D">Git</text>
-<text x="490" y="104" font-size="15" fill="#fff">Version</text>
-<text x="490" y="124" font-size="15" fill="#AEB8E6">Control</text>
-</g>
-<g class="floatS" style="animation-delay:1.5s">
-<rect x="700" y="11" width="198" height="138" rx="20" fill="#131A3A" stroke="#2DE2E6" stroke-width="2"/>
-<circle clip-path="url(#c)" cx="869" cy="40" r="46" fill="#2DE2E6" opacity=".10"/>
-<text x="723" y="73" font-size="36" font-weight="800" fill="#2DE2E6">Angular</text>
-<text x="723" y="104" font-size="15" fill="#fff">Currently</text>
-<text x="723" y="124" font-size="15" fill="#AEB8E6">Learning</text>
-</g><g clip-path="url(#c)"><rect class="shine" x="0" y="-60" width="130" height="290" fill="url(#shineG)"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="title">About me — Omnia Yasin</title>
+  <desc id="desc">About me. Still exploring, still building, still falling in love with the details that make a website feel effortless. For me, front-end is where curiosity meets creation. I focus on clean code, responsive websites, and interactive user interfaces shaping experiences that feel smooth, clear, and alive, while experimenting, learning naturally, and leaving my own touch in every detail.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#100B16"/><stop offset=".55" stop-color="#1D1422"/><stop offset="1" stop-color="#291725"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B1D31"/><stop offset="1" stop-color="#17121F"/></linearGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D69AB9"/><stop offset="1" stop-color="#9D6686"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F3E7EF"/><stop offset="1" stop-color="#E3B3CB"/></linearGradient>
+    <radialGradient id="mist" cx=".5" cy=".5" r=".3"><stop offset="0" stop-color="#D69AB9" stop-opacity=".16"/><stop offset="1" stop-color="#D69AB9" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .star { fill:#E8C8DA; transform-box:fill-box; transform-origin:center; animation:twinkle 3.8s ease-in-out infinite; }
+      .s2 { animation-delay:1.2s; } .s3 { animation-delay:2.1s; } .s4 { animation-delay:.6s; }
+      .float { animation:float 6s ease-in-out infinite; }
+      .rise { opacity:0; animation:rise .8s ease-out forwards; }
+      .r1 { animation-delay:.2s; } .r2 { animation-delay:.5s; } .r3 { animation-delay:.9s; }
+      @keyframes twinkle { 0%,100% {opacity:.22; transform:scale(.65)} 50% {opacity:1; transform:scale(1.18)} }
+      @keyframes float { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
+      @keyframes rise { from {opacity:0; transform:translateY(6px)} to {opacity:1; transform:translateY(0)} }
+      .draw { stroke-dasharray:260; stroke-dashoffset:260; animation:drawp 8s ease-in-out infinite; }
+      @keyframes drawp { 0% {stroke-dashoffset:260} 35%,80% {stroke-dashoffset:0} 100% {stroke-dashoffset:260} }
+      .anc { animation:ancv 8s ease-in-out infinite; }
+      @keyframes ancv { 0%,12% {opacity:0} 40%,80% {opacity:1} 100% {opacity:0} }
+      @media (prefers-reduced-motion: reduce) { *,*::before { animation:none !important; } .rise { opacity:1; } }
+    </style>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#mist)"/>
+  <path d="M0 284 C190 262 310 306 470 284 S820 270 1200 290 L1200 330 L0 330Z" fill="#160F1B" opacity=".72"/>
+  <path d="M0 285 C240 262 350 300 530 284 S900 272 1200 290" fill="none" stroke="#75415F" stroke-opacity=".35"/>
+  <g>
+    <circle class="star" cx="48" cy="34" r="2.2"/><circle class="star s2" cx="300" cy="30" r="1.7"/>
+    <circle class="star s3" cx="380" cy="24" r="1.8"/><circle class="star s4" cx="760" cy="30" r="2"/>
+    <circle class="star s3" cx="1170" cy="150" r="1.8"/><circle class="star s4" cx="1150" cy="306" r="1.7"/>
+    <circle class="star" cx="640" cy="308" r="1.6"/><circle class="star s2" cx="40" cy="306" r="1.7"/>
+    <path class="star s3" d="M990 36v9m-4.5-4.5h9" stroke="#E8C8DA" stroke-width="1.2"/>
+    <path class="star s4" d="M1100 296v8m-4-4h8" stroke="#E8C8DA" stroke-width="1.2"/>
+  </g>
+  <g class="float" filter="url(#glow)"><path d="M115 65a31 31 0 1 0 35 43a27 27 0 0 1-35-43Z" transform="translate(1090 -20) scale(.62)" fill="#D69AB9" opacity=".88"/></g>
+  <g class="rise r1" font-family="Segoe UI, Arial, sans-serif">
+    <text x="600" y="48" text-anchor="middle" font-size="15" letter-spacing="3.5" fill="#D69AB9">About me</text>
+    <path d="M470 43h62M668 43h62" stroke="#75415F" stroke-width="1"/>
+    <circle cx="470" cy="43" r="2.2" fill="#D69AB9"/><circle cx="730" cy="43" r="2.2" fill="#D69AB9"/>
+  </g>
+  <g font-family="Georgia, serif" fill="url(#head)" font-size="26" letter-spacing=".4" text-anchor="middle">
+    <text class="rise r1" x="600" y="98">Still exploring, still building, still falling in love with the details</text>
+    <text class="rise r1" x="600" y="132">that make a website feel effortless.</text>
+  </g>
+  <path d="M520 156h160" stroke="#75415F" stroke-width="1"/><path d="M600 151l5 5-5 5-5-5z" fill="#D69AB9"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#D8C5D2">
+    <text class="rise r2" x="600" y="196">For me, front-end is where curiosity meets creation. I focus on</text>
+    <text class="rise r2" x="600" y="222">clean code, responsive websites, and interactive user interfaces</text>
+    <text class="rise r3" x="600" y="248">shaping experiences that feel smooth, clear, and alive, while</text>
+    <text class="rise r3" x="600" y="274" fill="#B99CAD">experimenting, learning naturally, and leaving my own touch in every detail.</text>
+  </g>
+  <g>
+    <path class="draw" d="M60 272C120 272 130 190 200 190" fill="none" stroke="#D69AB9" stroke-width="2.4" stroke-linecap="round"/>
+    <g class="anc" stroke="#E8C8DA" stroke-width="1" fill="none">
+      <path d="M60 272H120M200 190H130" stroke-opacity=".6" stroke-dasharray="3 3"/>
+      <circle cx="120" cy="272" r="3.5"/><circle cx="130" cy="190" r="3.5"/>
+      <rect x="56" y="268" width="8" height="8" fill="#E8C8DA"/><rect x="196" y="186" width="8" height="8" fill="#E8C8DA"/>
+    </g>
+  </g>
+  <g>
+    <path class="draw" d="M1140 272C1080 272 1070 190 1000 190" fill="none" stroke="#D69AB9" stroke-width="2.4" stroke-linecap="round"/>
+    <g class="anc" stroke="#E8C8DA" stroke-width="1" fill="none">
+      <path d="M1140 272H1080M1000 190H1070" stroke-opacity=".6" stroke-dasharray="3 3"/>
+      <circle cx="1080" cy="272" r="3.5"/><circle cx="1070" cy="190" r="3.5"/>
+      <rect x="1136" y="268" width="8" height="8" fill="#E8C8DA"/><rect x="996" y="186" width="8" height="8" fill="#E8C8DA"/>
+    </g>
+  </g>
 </svg>
