@@ -3,11 +3,23 @@
 </p>
 
 <p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%"/>
+</p>
+
+<p align="center">
   <img src="./assets/about.svg" alt="About me — Omnia Yasin" width="100%"/>
 </p>
 
 <p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%"/>
+</p>
+
+<p align="center">
   <img src="./assets/skills.svg" alt="Skills — Omnia Yasin" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%"/>
 </p>
 
 <h3 align="center">GitHub Stats</h3>

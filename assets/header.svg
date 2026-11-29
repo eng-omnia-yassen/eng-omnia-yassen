@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
   <title id="title">Omnia Yasin — Front-End Developer</title>
   <desc id="desc">Turning ideas into engaging digital experiences through clean code, thoughtful design, and creativity.</desc>
   <defs>
@@ -56,10 +56,6 @@
     <path class="star s4" d="M30 200v8m-4-4h8" stroke="#E8C8DA" stroke-width="1.2"/>
   </g>
 
-  <!-- Crescent moon -->
-  <g class="float" filter="url(#glow)">
-    <path d="M115 65a31 31 0 1 0 35 43a27 27 0 0 1-35-43Z" transform="translate(940 -8) scale(.75)" fill="#D69AB9" opacity=".88"/>
-  </g>
 
   <!-- Left: intro text -->
   <g font-family="Segoe UI, Arial, sans-serif">

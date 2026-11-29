@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#75415F" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#75415F"/>
+      <stop offset=".38" stop-color="#9D6686"/>
+      <stop offset=".5" stop-color="#E8C8DA"/>
+      <stop offset=".62" stop-color="#9D6686"/>
+      <stop offset=".82" stop-color="#75415F"/>
+      <stop offset="1" stop-color="#75415F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F3E7EF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#F3E7EF" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#F3E7EF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="0" y="9" width="1200" height="10"/></clipPath>
+    <filter id="soft" x="-50%" y="-300%" width="200%" height="700%"><feGaussianBlur stdDeviation="2"/></filter>
+    <style>
+      .glint { animation:run 5.5s ease-in-out infinite; }
+      .gem { transform-box:fill-box; transform-origin:center; animation:pulse 2.8s ease-in-out infinite; }
+      .dot { animation:blink 2.8s ease-in-out infinite; }
+      @keyframes run { 0% {transform:translateX(-260px)} 100% {transform:translateX(1200px)} }
+      @keyframes pulse { 0%,100% {transform:scale(1) rotate(0deg); opacity:.85} 50% {transform:scale(1.25) rotate(90deg); opacity:1} }
+      @keyframes blink { 0%,100% {opacity:.35} 50% {opacity:1} }
+      @media (prefers-reduced-motion: reduce) { *,*::before { animation:none !important; } }
+    </style>
+  </defs>
+  <rect x="0" y="13" width="1200" height="2" rx="1" fill="url(#line)"/>
+  <g clip-path="url(#clip)"><rect class="glint" x="0" y="11" width="260" height="6" fill="url(#glint)" filter="url(#soft)"/></g>
+  <g>
+    <circle class="dot" cx="560" cy="14" r="2.2" fill="#D69AB9"/><circle class="dot" cx="640" cy="14" r="2.2" fill="#D69AB9" style="animation-delay:1.4s"/>
+    <path class="gem" d="M600 6l8 8-8 8-8-8z" fill="#D69AB9"/>
+  </g>
+</svg>
