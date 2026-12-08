@@ -6,10 +6,11 @@
 
 <p align="center">
   <a href="mailto:omniayasin893@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D69AB9?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/GMAIL-1D1422?style=for-the-badge&logo=gmail&logoColor=E8C8DA&labelColor=75415F" alt="Gmail"/>
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/omnia-yassen-8873a0414/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-D69AB9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-1D1422?style=for-the-badge&logo=linkedin&logoColor=E8C8DA&labelColor=75415F" alt="LinkedIn"/>
   </a>
 </p>
 
@@ -33,81 +34,103 @@
   <img src="./assets/divider.svg" alt="" width="100%"/>
 </p>
 
-<h2 align="center">🚀 Featured Projects</h2>
-<p align="center">A selection of my front-end projects</p>
+<h2 align="center">✦ Portfolio</h2>
+<p align="center"><strong>Selected Front-End Projects</strong></p>
 
-<table>
+<table width="100%" cellpadding="16" cellspacing="8">
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">GLOWORA</h3>
-      <p align="center">An Angular-based web application with a responsive interface.</p>
+    <td width="50%" valign="top" bgcolor="#1D1422">
+      <p align="center"><img src="https://img.shields.io/badge/01-D69AB9?style=for-the-badge&labelColor=75415F" alt="Project 01"/></p>
+      <h3 align="center"><font color="#E8C8DA">GLOWORA</font></h3>
+      <p align="center"><font color="#D8C5D2">A responsive Angular web application built with a modern component-based structure.</font></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
+        <img src="https://img.shields.io/badge/ANGULAR-75415F?style=flat-square&logo=angular&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/TYPESCRIPT-75415F?style=flat-square&logo=typescript&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/SCSS-75415F?style=flat-square&logo=sass&logoColor=E8C8DA"/>
       </p>
-      <p align="center"><a href="https://github.com/eng-omnia-yassen/GLOWORA">View Repository ↗</a></p>
+      <p align="center">
+        <a href="https://github.com/eng-omnia-yassen/GLOWORA"><img src="https://img.shields.io/badge/GITHUB-75415F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://eng-omnia-yassen.github.io/GLOWORA/"><img src="https://img.shields.io/badge/LIVE_DEMO-D69AB9?style=for-the-badge&logo=googlechrome&logoColor=1D1422" alt="Live Demo"/></a>
+      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Delicious</h3>
-      <p align="center">A restaurant website showcasing food, menu sections, and restaurant information.</p>
+    <td width="50%" valign="top" bgcolor="#1D1422">
+      <p align="center"><img src="https://img.shields.io/badge/02-D69AB9?style=for-the-badge&labelColor=75415F" alt="Project 02"/></p>
+      <h3 align="center"><font color="#E8C8DA">Delicious</font></h3>
+      <p align="center"><font color="#D8C5D2">A restaurant website featuring elegant food sections, menu, chefs, and contact information.</font></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/HTML5-75415F?style=flat-square&logo=html5&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/CSS3-75415F?style=flat-square&logo=css3&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/BOOTSTRAP-75415F?style=flat-square&logo=bootstrap&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/JAVASCRIPT-75415F?style=flat-square&logo=javascript&logoColor=E8C8DA"/>
       </p>
-      <p align="center"><a href="https://github.com/eng-omnia-yassen/Delicious">GitHub</a> · <a href="https://eng-omnia-yassen.github.io/Delicious/">Live Demo</a></p>
+      <p align="center">
+        <a href="https://github.com/eng-omnia-yassen/Delicious"><img src="https://img.shields.io/badge/GITHUB-75415F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://eng-omnia-yassen.github.io/Delicious/"><img src="https://img.shields.io/badge/LIVE_DEMO-D69AB9?style=for-the-badge&logo=googlechrome&logoColor=1D1422" alt="Live Demo"/></a>
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">L10N House</h3>
-      <p align="center">A website for a professional translation and localization service.</p>
+    <td width="50%" valign="top" bgcolor="#1D1422">
+      <p align="center"><img src="https://img.shields.io/badge/03-D69AB9?style=for-the-badge&labelColor=75415F" alt="Project 03"/></p>
+      <h3 align="center"><font color="#E8C8DA">L10N House</font></h3>
+      <p align="center"><font color="#D8C5D2">A professional translation and localization services website with interactive sections.</font></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Plugins-75415F?style=flat-square"/>
-        <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white"/>
+        <img src="https://img.shields.io/badge/HTML5-75415F?style=flat-square&logo=html5&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/CSS3-75415F?style=flat-square&logo=css3&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/JAVASCRIPT-75415F?style=flat-square&logo=javascript&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/JQUERY-75415F?style=flat-square&logo=jquery&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/PLUGINS-75415F?style=flat-square&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/SCSS-75415F?style=flat-square&logo=sass&logoColor=E8C8DA"/>
       </p>
-      <p align="center"><a href="https://github.com/eng-omnia-yassen/L10N-House">GitHub</a> · <a href="https://eng-omnia-yassen.github.io/L10N-House/">Live Demo</a></p>
+      <p align="center">
+        <a href="https://github.com/eng-omnia-yassen/L10N-House"><img src="https://img.shields.io/badge/GITHUB-75415F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://eng-omnia-yassen.github.io/L10N-House/"><img src="https://img.shields.io/badge/LIVE_DEMO-D69AB9?style=for-the-badge&logo=googlechrome&logoColor=1D1422" alt="Live Demo"/></a>
+      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Nike</h3>
-      <p align="center">A responsive Nike-inspired product website with interactive shopping sections.</p>
+    <td width="50%" valign="top" bgcolor="#1D1422">
+      <p align="center"><img src="https://img.shields.io/badge/04-D69AB9?style=for-the-badge&labelColor=75415F" alt="Project 04"/></p>
+      <h3 align="center"><font color="#E8C8DA">Nike</font></h3>
+      <p align="center"><font color="#D8C5D2">A Nike-inspired shopping experience with product showcases and interactive sections.</font></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/HTML5-75415F?style=flat-square&logo=html5&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/CSS3-75415F?style=flat-square&logo=css3&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/BOOTSTRAP-75415F?style=flat-square&logo=bootstrap&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/JAVASCRIPT-75415F?style=flat-square&logo=javascript&logoColor=E8C8DA"/>
       </p>
-      <p align="center"><a href="https://github.com/eng-omnia-yassen/Nike">GitHub</a> · <a href="https://eng-omnia-yassen.github.io/Nike/">Live Demo</a></p>
+      <p align="center">
+        <a href="https://github.com/eng-omnia-yassen/Nike"><img src="https://img.shields.io/badge/GITHUB-75415F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://eng-omnia-yassen.github.io/Nike/"><img src="https://img.shields.io/badge/LIVE_DEMO-D69AB9?style=for-the-badge&logo=googlechrome&logoColor=1D1422" alt="Live Demo"/></a>
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Dine-Out</h3>
-      <p align="center">A restaurant website with menu, testimonials, team, and order sections.</p>
+    <td width="50%" valign="top" bgcolor="#1D1422">
+      <p align="center"><img src="https://img.shields.io/badge/05-D69AB9?style=for-the-badge&labelColor=75415F" alt="Project 05"/></p>
+      <h3 align="center"><font color="#E8C8DA">Dine-Out</font></h3>
+      <p align="center"><font color="#D8C5D2">A restaurant website with dedicated menu, testimonials, team, and ordering sections.</font></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/HTML5-75415F?style=flat-square&logo=html5&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/CSS3-75415F?style=flat-square&logo=css3&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/BOOTSTRAP-75415F?style=flat-square&logo=bootstrap&logoColor=E8C8DA"/>
       </p>
-      <p align="center"><a href="https://github.com/eng-omnia-yassen/Dine-Out">GitHub</a> · <a href="https://eng-omnia-yassen.github.io/Dine-Out/">Live Demo</a></p>
+      <p align="center">
+        <a href="https://github.com/eng-omnia-yassen/Dine-Out"><img src="https://img.shields.io/badge/GITHUB-75415F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://eng-omnia-yassen.github.io/Dine-Out/"><img src="https://img.shields.io/badge/LIVE_DEMO-D69AB9?style=for-the-badge&logo=googlechrome&logoColor=1D1422" alt="Live Demo"/></a>
+      </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">KAFFA</h3>
-      <p align="center">A specialty coffee website featuring the menu, services, coffee beans, and booking sections.</p>
+    <td width="50%" valign="top" bgcolor="#1D1422">
+      <p align="center"><img src="https://img.shields.io/badge/06-D69AB9?style=for-the-badge&labelColor=75415F" alt="Project 06"/></p>
+      <h3 align="center"><font color="#E8C8DA">KAFFA</font></h3>
+      <p align="center"><font color="#D8C5D2">A specialty coffee website presenting its services, menu, coffee beans, and table booking.</font></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/HTML5-75415F?style=flat-square&logo=html5&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/CSS3-75415F?style=flat-square&logo=css3&logoColor=E8C8DA"/>
+        <img src="https://img.shields.io/badge/BOOTSTRAP-75415F?style=flat-square&logo=bootstrap&logoColor=E8C8DA"/>
       </p>
-      <p align="center"><a href="https://github.com/eng-omnia-yassen/kaffa">GitHub</a> · <a href="https://eng-omnia-yassen.github.io/kaffa/">Live Demo</a></p>
+      <p align="center">
+        <a href="https://github.com/eng-omnia-yassen/kaffa"><img src="https://img.shields.io/badge/GITHUB-75415F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+        <a href="https://eng-omnia-yassen.github.io/kaffa/"><img src="https://img.shields.io/badge/LIVE_DEMO-D69AB9?style=for-the-badge&logo=googlechrome&logoColor=1D1422" alt="Live Demo"/></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -119,10 +142,10 @@
 <h2 align="center">🛠️ Tools & Technologies</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-75415F?style=for-the-badge&logo=visualstudiocode&logoColor=E8C8DA"/>
+  <img src="https://img.shields.io/badge/Git-75415F?style=for-the-badge&logo=git&logoColor=E8C8DA"/>
+  <img src="https://img.shields.io/badge/GitHub-75415F?style=for-the-badge&logo=github&logoColor=E8C8DA"/>
+  <img src="https://img.shields.io/badge/Postman-75415F?style=for-the-badge&logo=postman&logoColor=E8C8DA"/>
 </p>
 
 <p align="center">
