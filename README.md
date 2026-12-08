@@ -39,7 +39,6 @@
 <table width="100%" cellpadding="18" cellspacing="10">
   <tr>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><img src="https://img.shields.io/badge/01-F3E7EF?style=for-the-badge&labelColor=75415F" alt="Project 01"/></p>
       <p align="center"><a href="https://eng-omnia-yassen.github.io/GLOWORA/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/GLOWORA/" alt="GLOWORA website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">GLOWORA</font></h3>
       <p align="center"><font color="#D8C5D2">A responsive Angular web application built with a modern component-based structure.</font></p>
@@ -54,7 +53,6 @@
       </p>
     </td>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><img src="https://img.shields.io/badge/02-F3E7EF?style=for-the-badge&labelColor=75415F" alt="Project 02"/></p>
       <p align="center"><a href="https://eng-omnia-yassen.github.io/Delicious/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/Delicious/" alt="Delicious website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">Delicious</font></h3>
       <p align="center"><font color="#D8C5D2">A restaurant website featuring elegant food sections, menu, chefs, and contact information.</font></p>
@@ -72,7 +70,6 @@
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><img src="https://img.shields.io/badge/03-F3E7EF?style=for-the-badge&labelColor=75415F" alt="Project 03"/></p>
       <p align="center"><a href="https://eng-omnia-yassen.github.io/L10N-House/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/L10N-House/" alt="L10N House website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">L10N House</font></h3>
       <p align="center"><font color="#D8C5D2">A professional translation and localization services website with interactive sections.</font></p>
@@ -90,7 +87,6 @@
       </p>
     </td>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><img src="https://img.shields.io/badge/04-F3E7EF?style=for-the-badge&labelColor=75415F" alt="Project 04"/></p>
       <p align="center"><a href="https://eng-omnia-yassen.github.io/Nike/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/Nike/" alt="Nike website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">Nike</font></h3>
       <p align="center"><font color="#D8C5D2">A Nike-inspired shopping experience with product showcases and interactive sections.</font></p>
@@ -108,7 +104,6 @@
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><img src="https://img.shields.io/badge/05-F3E7EF?style=for-the-badge&labelColor=75415F" alt="Project 05"/></p>
       <p align="center"><a href="https://eng-omnia-yassen.github.io/Dine-Out/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/Dine-Out/" alt="Dine-Out website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">Dine-Out</font></h3>
       <p align="center"><font color="#D8C5D2">A restaurant website with dedicated menu, testimonials, team, and ordering sections.</font></p>
@@ -123,7 +118,6 @@
       </p>
     </td>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><img src="https://img.shields.io/badge/06-F3E7EF?style=for-the-badge&labelColor=75415F" alt="Project 06"/></p>
       <p align="center"><a href="https://eng-omnia-yassen.github.io/kaffa/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/kaffa/" alt="KAFFA website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">KAFFA</font></h3>
       <p align="center"><font color="#D8C5D2">A specialty coffee website presenting its services, menu, coffee beans, and table booking.</font></p>
