@@ -146,8 +146,8 @@
 </p>
 
 <p align="center">
-  <img alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng-omnia-yassen&theme=github_dark&bg_color=1D1422&title_color=D69AB9&text_color=D8C5D2&border_color=75415F"/>
-  <img alt="Most used language in commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eng-omnia-yassen&theme=github_dark&bg_color=1D1422&title_color=D69AB9&text_color=D8C5D2&border_color=75415F"/>
+  <img alt="Top Languages by Repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng-omnia-yassen&theme=github_dark&bg_color=1D1422&title_color=D69AB9&text_color=D8C5D2&border_color=75415F"/>
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=eng-omnia-yassen&show_icons=true&hide_border=true&bg_color=1D1422&title_color=D69AB9&text_color=D8C5D2&icon_color=E8C8DA&ring_color=D69AB9"/>
 </p>
 
 <p align="center">
