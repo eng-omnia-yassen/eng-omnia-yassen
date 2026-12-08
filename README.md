@@ -39,7 +39,7 @@
 <table width="100%" cellpadding="18" cellspacing="10">
   <tr>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><a href="https://eng-omnia-yassen.github.io/GLOWORA/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/GLOWORA/" alt="GLOWORA website preview" width="100%"/></a></p>
+      <p align="center"><a href="https://eng-omnia-yassen.github.io/GLOWORA/"><img src="https://image.thum.io/get/width/1200/viewportWidth/1366/viewportHeight/768/noanimate/https://eng-omnia-yassen.github.io/GLOWORA/" alt="GLOWORA website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">GLOWORA</font></h3>
       <p align="center"><font color="#D8C5D2">A responsive Angular web application built with a modern component-based structure.</font></p>
       <p align="center">
@@ -53,7 +53,7 @@
       </p>
     </td>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><a href="https://eng-omnia-yassen.github.io/Delicious/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/Delicious/" alt="Delicious website preview" width="100%"/></a></p>
+      <p align="center"><a href="https://eng-omnia-yassen.github.io/Delicious/"><img src="https://image.thum.io/get/width/1200/viewportWidth/1366/viewportHeight/768/noanimate/https://eng-omnia-yassen.github.io/Delicious/" alt="Delicious website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">Delicious</font></h3>
       <p align="center"><font color="#D8C5D2">A restaurant website featuring elegant food sections, menu, chefs, and contact information.</font></p>
       <p align="center">
@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><a href="https://eng-omnia-yassen.github.io/L10N-House/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/L10N-House/" alt="L10N House website preview" width="100%"/></a></p>
+      <p align="center"><a href="https://eng-omnia-yassen.github.io/L10N-House/"><img src="https://image.thum.io/get/width/1200/viewportWidth/1366/viewportHeight/768/noanimate/https://eng-omnia-yassen.github.io/L10N-House/" alt="L10N House website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">L10N House</font></h3>
       <p align="center"><font color="#D8C5D2">A professional translation and localization services website with interactive sections.</font></p>
       <p align="center">
@@ -87,7 +87,7 @@
       </p>
     </td>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><a href="https://eng-omnia-yassen.github.io/Nike/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/Nike/" alt="Nike website preview" width="100%"/></a></p>
+      <p align="center"><a href="https://eng-omnia-yassen.github.io/Nike/"><img src="https://image.thum.io/get/width/1200/viewportWidth/1366/viewportHeight/768/noanimate/https://eng-omnia-yassen.github.io/Nike/" alt="Nike website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">Nike</font></h3>
       <p align="center"><font color="#D8C5D2">A Nike-inspired shopping experience with product showcases and interactive sections.</font></p>
       <p align="center">
@@ -104,7 +104,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><a href="https://eng-omnia-yassen.github.io/Dine-Out/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/Dine-Out/" alt="Dine-Out website preview" width="100%"/></a></p>
+      <p align="center"><a href="https://eng-omnia-yassen.github.io/Dine-Out/"><img src="https://image.thum.io/get/width/1200/viewportWidth/1366/viewportHeight/768/noanimate/https://eng-omnia-yassen.github.io/Dine-Out/" alt="Dine-Out website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">Dine-Out</font></h3>
       <p align="center"><font color="#D8C5D2">A restaurant website with dedicated menu, testimonials, team, and ordering sections.</font></p>
       <p align="center">
@@ -118,7 +118,7 @@
       </p>
     </td>
     <td width="50%" valign="top" bgcolor="#1D1422">
-      <p align="center"><a href="https://eng-omnia-yassen.github.io/kaffa/"><img src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://eng-omnia-yassen.github.io/kaffa/" alt="KAFFA website preview" width="100%"/></a></p>
+      <p align="center"><a href="https://eng-omnia-yassen.github.io/kaffa/"><img src="https://image.thum.io/get/width/1200/viewportWidth/1366/viewportHeight/768/noanimate/https://eng-omnia-yassen.github.io/kaffa/" alt="KAFFA website preview" width="100%"/></a></p>
       <h3 align="center"><font color="#D69AB9">KAFFA</font></h3>
       <p align="center"><font color="#D8C5D2">A specialty coffee website presenting its services, menu, coffee beans, and table booking.</font></p>
       <p align="center">
