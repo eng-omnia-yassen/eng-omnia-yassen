@@ -9,7 +9,7 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/omnia-yassen-8873a0414/"><img src="https://img.shields.io/badge/LINKEDIN-75415F?style=for-the-badge&logo=linkedin&logoColor=E8C8DA" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="#portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-D69AB9?style=for-the-badge&logo=githubpages&logoColor=1D1422" alt="Portfolio"/></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/PORTFOLIO-D69AB9?style=for-the-badge&logo=github&logoColor=1D1422" alt="Portfolio"/></a>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
   <img src="./assets/divider.svg" alt="" width="100%"/>
 </p>
 
-<h2 id="portfolio" align="center">✦ Portfolio</h2>
+<h2 id="projects" align="center">✦ Projects</h2>
 <p align="center"><strong>Selected Front-End Projects</strong></p>
 <p align="center"><font color="#D8C5D2">A collection of responsive websites and front-end applications.</font></p>
 
@@ -138,8 +138,6 @@
   <img src="./assets/divider.svg" alt="" width="100%"/>
 </p>
 
-<h2 align="center">🧰 Development Tools</h2>
-<p align="center"><font color="#D8C5D2">Tools I use while building and managing front-end projects</font></p>
 <p align="center">
   <img src="https://img.shields.io/badge/VS_CODE-75415F?style=for-the-badge&logo=visualstudiocode&logoColor=E8C8DA" alt="Visual Studio Code"/>
   <img src="https://img.shields.io/badge/GIT-75415F?style=for-the-badge&logo=git&logoColor=E8C8DA" alt="Git"/>
@@ -148,20 +146,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%"/>
-</p>
-
-<h2 align="center">📊 GitHub Languages</h2>
-<p align="center">
   <img alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng-omnia-yassen&theme=github_dark&bg_color=1D1422&title_color=D69AB9&text_color=D8C5D2&border_color=75415F"/>
   <img alt="Most used language in commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eng-omnia-yassen&theme=github_dark&bg_color=1D1422&title_color=D69AB9&text_color=D8C5D2&border_color=75415F"/>
 </p>
 
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%"/>
-</p>
-
-<h2 align="center">📈 GitHub Stats</h2>
 <p align="center">
   <img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=eng-omnia-yassen&show_icons=true&border_radius=18&bg_color=1D1422&border_color=75415F&title_color=D69AB9&text_color=D8C5D2&icon_color=E8C8DA&ring_color=D69AB9&include_all_commits=true&count_private=true"/>
 </p>
